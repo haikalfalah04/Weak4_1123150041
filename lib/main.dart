@@ -31,7 +31,7 @@ class _HomeScreenState extends State<HomeScreen> {
   static const List<Widget> _pages = <Widget>[
     Center(
       child: Text(
-        "Halo, saya Haikal Falah!",
+        "welkam, saya Haikal Falah!",
         style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
       ),
     ),
